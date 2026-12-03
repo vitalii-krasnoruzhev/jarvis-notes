@@ -1,0 +1,3 @@
+#!/bin/zsh
+# Start Jarvis Notes with Homebrew Python: ./jarvis-notes setup|run|say TEXT|status
+cd "${0:A:h}" && exec /opt/homebrew/bin/python3.13 -B -m jarvis_notes "$@"
